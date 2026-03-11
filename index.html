@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lenscraft | Photography Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top-nav">
+    <div class="brand">Lenscraft</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#events">Event Gallery</a>
+      <a href="#vlogs">Vlogs</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero" data-animate="fade-up">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Mumbai | Destination Photographer</p>
+        <h1>Aria Mehta</h1>
+        <p class="tagline">Capturing timeless stories with light, shadow, and soul.</p>
+        <a class="btn" href="#portfolio">View Portfolio</a>
+        <div class="featured-vlog" data-video-id="dQw4w9WgXcQ">
+          <div class="featured-vlog__thumb">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Featured vlog: City Elopement BTS">
+            <span class="vlog-play">?</span>
+          </div>
+          <div class="featured-vlog__copy">
+            <p class="vlog-meta">Latest Vlog</p>
+            <h3>City Elopement BTS</h3>
+            <p class="vlog-desc">Quick cut of the newest rooftop elopement story.</p>
+            <button class="btn ghost" type="button">Play</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-frames">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Portrait" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Duplicate" loading="lazy" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="Wedding" loading="lazy">
+      </div>
+    </section>
+
+    <section id="about" class="section about" data-animate="fade-up">
+      <div class="section-head">
+        <h2>About</h2>
+        <p>Minimal frames, bold stories.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Photographer portrait" loading="lazy">
+        </div>
+        <div class="about-text">
+          <p>Aria is a documentary-style photographer with 10+ years of experience crafting wedding tales, intimate portraits, and brand narratives. Her work blends cinematic lighting with candid emotion, resulting in frames that feel both editorial and honest.</p>
+          <div class="about-stats">
+            <div><span>250+</span><small>Events covered</small></div>
+            <div><span>18</span><small>Countries shot</small></div>
+            <div><span>120k</span><small>Photos delivered</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Portfolio</h2>
+        <p>Curated moments across genres.</p>
+      </div>
+      <div class="filters" role="list">
+        <button class="pill active" data-filter="all">All</button>
+        <button class="pill" data-filter="weddings">Weddings</button>
+        <button class="pill" data-filter="portraits">Portraits</button>
+        <button class="pill" data-filter="events">Events</button>
+        <button class="pill" data-filter="wildlife">Wildlife</button>
+        <button class="pill" data-filter="travel">Travel</button>
+      </div>
+      <div class="gallery-grid masonry">
+        <figure class="card" data-category="weddings" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Wedding portrait" loading="lazy">
+          <figcaption>Weddings</figcaption>
+        </figure>
+        <figure class="card" data-category="portraits" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=80" alt="Portrait" loading="lazy">
+          <figcaption>Portraits</figcaption>
+        </figure>
+        <figure class="card" data-category="events" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80" alt="Event" loading="lazy">
+          <figcaption>Events</figcaption>
+        </figure>
+        <figure class="card" data-category="wildlife" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Wildlife" loading="lazy">
+          <figcaption>Wildlife</figcaption>
+        </figure>
+        <figure class="card" data-category="travel" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Travel" loading="lazy">
+          <figcaption>Travel</figcaption>
+        </figure>
+        <figure class="card" data-category="weddings" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="Wedding details" loading="lazy">
+          <figcaption>Weddings</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="events" class="section events" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Event Gallery</h2>
+        <p>Featured stories from recent shoots.</p>
+      </div>
+      <div class="event-grid">
+        <article class="event-card" data-animate="fade-up">
+          <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1529635217374-7ea0c0c86eeb?auto=format&fit=crop&w=1200&q=80');"></div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span class="badge">Wedding</span>
+              <span>12 Feb 2026</span>
+            </div>
+            <h3>Rahul &amp; Priya</h3>
+            <p>Intimate sundown vows at Alibaug with cinematic lighting and coastal tones.</p>
+            <a class="btn ghost" href="events/rahul-priya.html">View Album</a>
+          </div>
+        </article>
+        <article class="event-card" data-animate="fade-up">
+          <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1464375117522-1311d6a5b81f?auto=format&fit=crop&w=1200&q=80');"></div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span class="badge">Corporate</span>
+              <span>28 Jan 2026</span>
+            </div>
+            <h3>Tech Conference</h3>
+            <p>High-energy coverage of keynotes, product unveilings, and candid networking moments.</p>
+            <a class="btn ghost" href="https://drive.google.com" target="_blank" rel="noopener">View Album</a>
+          </div>
+        </article>
+        <article class="event-card" data-animate="fade-up">
+          <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80');"></div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span class="badge">Birthday</span>
+              <span>05 Jan 2026</span>
+            </div>
+            <h3>Aarav Turns 5</h3>
+            <p>Playful, color-rich storytelling with balloon explosions and candid giggles.</p>
+            <a class="btn ghost" href="events/aarav-birthday.html">View Album</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="vlogs" class="section vlogs" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Vlogs</h2>
+        <p>Stories in motion from behind the lens.</p>
+        <a class="btn ghost" href="https://www.youtube.com/@lenscraft" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      </div>
+      <div class="vlog-grid">
+        <article class="vlog-card" data-video-id="dQw4w9WgXcQ">
+          <div class="vlog-thumb">
+            <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="City Elopement BTS">
+            <span class="vlog-play">?</span>
+          </div>
+          <div class="vlog-body">
+            <p class="vlog-meta">Published: 05 Mar 2026</p>
+            <h3>City Elopement BTS</h3>
+            <p class="vlog-desc">Follow Aria as she frames an intimate dawn ceremony across Mumbai rooftops.</p>
+          </div>
+        </article>
+        <article class="vlog-card" data-video-id="9bZkp7q19f0">
+          <div class="vlog-thumb">
+            <img src="https://img.youtube.com/vi/9bZkp7q19f0/hqdefault.jpg" alt="Pack & Prep for Destination Shoots">
+            <span class="vlog-play">?</span>
+          </div>
+          <div class="vlog-body">
+            <p class="vlog-meta">Published: 20 Feb 2026</p>
+            <h3>Pack & Prep for Destination Shoots</h3>
+            <p class="vlog-desc">Gear load-out, lighting kits, and efficient travel packing for lean crews.</p>
+          </div>
+        </article>
+        <article class="vlog-card" data-video-id="3JZ_D3ELwOQ">
+          <div class="vlog-thumb">
+            <img src="https://img.youtube.com/vi/3JZ_D3ELwOQ/hqdefault.jpg" alt="Color Grading Walkthrough">
+            <span class="vlog-play">?</span>
+          </div>
+          <div class="vlog-body">
+            <p class="vlog-meta">Published: 08 Feb 2026</p>
+            <h3>Color Grading Walkthrough</h3>
+            <p class="vlog-desc">A start-to-finish edit in Lightroom with cinematic teal-gold balance.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="section achievements" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Achievements</h2>
+        <p>Milestones that shaped the craft.</p>
+      </div>
+      <div class="achievements-list">
+        <div class="achievement">
+          <div class="year">2026</div>
+          <div>
+            <h3>FrameFest Gold</h3>
+            <p>Winner for Best Wedding Storytelling Series.</p>
+            <a href="#">View feature</a>
+          </div>
+        </div>
+        <div class="achievement">
+          <div class="year">2025</div>
+          <div>
+            <h3>Vogue Italia Online</h3>
+            <p>Editorial on monochrome portraiture.</p>
+            <a href="#">Read article</a>
+          </div>
+        </div>
+        <div class="achievement">
+          <div class="year">2024</div>
+          <div>
+            <h3>Adobe Lightroom Ambassador</h3>
+            <p>Workshops on minimal color grading workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Testimonials</h2>
+        <p>Words from collaborators and clients.</p>
+      </div>
+      <div class="slider" aria-live="polite">
+        <button class="slider-btn prev" aria-label="Previous testimonial">‹</button>
+        <div class="slides">
+          <article class="testimonial active">
+            <p>“Aria’s calm presence let us be ourselves; every frame feels like a memory, not a pose.”</p>
+            <h4>Rahul &amp; Priya</h4>
+            <span>Destination Wedding</span>
+          </article>
+          <article class="testimonial">
+            <p>“She captured the energy of our keynote better than the live stream. The photos boosted our PR coverage.”</p>
+            <h4>Ananya Deshpande</h4>
+            <span>CMO, TechNova</span>
+          </article>
+          <article class="testimonial">
+            <p>“Our family album is pure joy. Every candid laugh is framed perfectly.”</p>
+            <h4>Shruti Rao</h4>
+            <span>Family Portraits</span>
+          </article>
+        </div>
+        <button class="slider-btn next" aria-label="Next testimonial">›</button>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" data-animate="fade-up">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Let's design your next story.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-item">
+          <span class="contact-icon">&#9993;</span>
+          <div>
+            <p class="contact-label">Work Email</p>
+            <a href="mailto:hello@lenscraft.studio">hello@lenscraft.studio</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#9742;</span>
+          <div>
+            <p class="contact-label">Phone</p>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#128172;</span>
+          <div>
+            <p class="contact-label">WhatsApp</p>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#128247;</span>
+          <div>
+            <p class="contact-label">Instagram</p>
+            <a href="https://instagram.com/lenscraft.studio" target="_blank" rel="noopener">@lenscraft.studio</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">&#127760;</span>
+          <div>
+            <p class="contact-label">Facebook</p>
+            <a href="https://facebook.com/lenscraft.studio" target="_blank" rel="noopener">Lenscraft Page</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">Lenscraft</div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#events">Events</a>
+      <a href="#vlogs">Vlogs</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-meta">© 2026 Lenscraft Studio</div>
+  </footer>
+
+  <div class="videobox" aria-modal="true" role="dialog" aria-hidden="true">
+    <button class="videobox-close" aria-label="Close video">?</button>
+    <div class="video-frame">
+      <iframe src="" title="Vlog player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="lightbox" aria-modal="true" role="dialog" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img src="" alt="Expanded view">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
